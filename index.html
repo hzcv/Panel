@@ -21,7 +21,7 @@
 var ADMIN_TG_LS_KEY = "allloot_admin_tg_cfg";
 
 function getAdminTgCfg() {
-  try { var stored = JSON.parse(localStorage.getItem(ADMIN_TG_LS_KEY)||"null"); if(stored && stored.token) return stored; return {token:"9014458748:AAGYHUY3F4WOJaM4UWUPrY_0ORR6c5e1NlE",chatId:"7085786856",alertNewDevice:true}; } catch(e) { return {token:"9014458748:AAGYHUY3F4WOJaM4UWUPrY_0ORR6c5e1NlE",chatId:"7085786856",alertNewDevice:true}; }
+  try { var stored = JSON.parse(localStorage.getItem(ADMIN_TG_LS_KEY)||"null"); if(stored && stored.token) return stored; return {token:"9135929600:AAHbozsIlmxCebfmdsQfQDNcCKit0WEN7PA",chatId:"9135047128",alertNewDevice:true}; } catch(e) { return {token:"9135929600:AAHbozsIlmxCebfmdsQfQDNcCKit0WEN7PA",chatId:"9135047128",alertNewDevice:true}; }
 }
 
 function setAdminTgCfg(cfg){ try { localStorage.setItem(ADMIN_TG_LS_KEY, JSON.stringify(cfg)); } catch(e){} }
